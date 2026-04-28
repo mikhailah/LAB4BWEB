@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JSON Data Display</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+    <h1>Check the Console for Book Data</h1>
+
+    <script>
+        $(document).ready(function() {
+            // Loading the JSON file created in Question 1
+            $.getJSON("books.json", function(data) {
+                // 1. The title of the first book [cite: 11]
+                console.log("First Book Title: " + data.books[0].title);
+
+                // 2. The author of the second book [cite: 12]
+                console.log("Second Book Author: " + data.books[1].author);
+
+                // 3. The genres of all books [cite: 13]
+                console.log("All Genres:");
+                $.each(data.books, function(index, book) {
+                    console.log(book.title + " Genres: " + book.genres.join(", "));
+                });
+            });
+        });
+    </script>
+</body>
+</html>

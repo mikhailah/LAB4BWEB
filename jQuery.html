@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lab 4b - jQuery</title>
+
+    <!-- Import jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        .myStyle {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>jQuery Example</h2>
+
+<!-- (a) Tukar Text -->
+<p id="myElement">Original Text</p>
+
+<!-- (b) Add Class -->
+<div id="myDIV">This is a DIV</div>
+
+<!-- (c) Button Click -->
+<button id="myButton">Click Me</button>
+
+<script>
+$(document).ready(function(){
+
+    // (a) Tukar text
+    $("#myElement").text("Modified Text");
+
+    // (b) Add class
+    $("#myDIV").addClass("myStyle");
+
+    // (c) Button click
+    $("#myButton").click(function(){
+        alert("Button clicked!");
+    });
+
+});
+</script>
+
+</body>
+</html>
